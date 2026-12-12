@@ -1,0 +1,6 @@
+fuente,clave_logica,filas,duplicados_exactos,filas_tras_deduplicar,claves_unicas,colisiones_clave,columnas_con_nulos,nulos_totales,columnas_con_violaciones,violaciones_totales
+games,partida_id,1575,45,1530,1530,0,1,40,2,94
+pacman_states,partida_id + turno,142381,4147,138234,138234,0,4,13085,9,24470
+ghost_states,partida_id + turno + fantasma,569524,16588,552936,552936,0,1,6846,3,45022
+game_events,partida_id + evento_id,40393,1176,39217,39217,0,0,0,2,1225
+game_metadata,partida_id,1575,45,1530,1530,0,1,62,2,78

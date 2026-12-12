@@ -1,0 +1,9 @@
+# Normalizar finales de linea en el codigo: se desarrolla en Windows y debe
+# ejecutarse tambien en Linux/macOS sin ruido CRLF en los diffs.
+* text=auto eol=lf
+
+# Los datos crudos NO se normalizan: Git no debe alterar ni un byte de los
+# archivos originales del auxiliar.
+data/raw/** -text
+*.joblib binary
+*.pdf binary

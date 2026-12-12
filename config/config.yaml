@@ -1,0 +1,31 @@
+# Configuracion unica del proyecto. Todo parametro reproducible vive aqui,
+# no incrustado en el codigo, para que las metricas se puedan repetir desde
+# lo entregado (requisito 4.4 del enunciado).
+
+semilla: 20262026
+
+rutas:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  reportes: reportes
+  artefactos: artefactos
+  experimentos: experimentos
+
+# Ventana de la etiqueta, segun el enunciado: muerte en (t, t+10].
+etiqueta:
+  columna: pierde_vida
+  ventana_turnos: 10
+
+# Division por partida completa. El enunciado recomienda 70/15/15 y exige
+# que ninguna partida aparezca en mas de un conjunto.
+particiones:
+  entrenamiento: 0.70
+  validacion: 0.15
+  prueba: 0.15
+  agrupar_por: partida_id
+
+# Validacion cruzada agrupada por partida, minimo tres pliegues.
+validacion_cruzada:
+  pliegues: 3
+  agrupar_por: partida_id
